@@ -1,0 +1,5 @@
+a village landscape, {trigger}
+a portrait of a woman wearing traditional clothing, {trigger}
+an abstract geometric pattern, {trigger}
+a market scene with people, {trigger}
+a textile pattern close-up, {trigger}
